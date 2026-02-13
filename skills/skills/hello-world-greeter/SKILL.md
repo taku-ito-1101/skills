@@ -1,6 +1,6 @@
 ---
 name: hello-world-greeter
-description: Return a fixed greeting response for simple greeting requests. Use this skill when the user asks for a greeting (for example: hello, hi, hey, good morning, konnichiwa, ohayo).
+description: Return a fixed greeting response for simple greeting requests. Use this skill when the user asks for a greeting.
 ---
 
 # hello-world-greeter
